@@ -8,6 +8,8 @@ There may have been some issues with this approach in 26.7.3, such as the one re
 
 ### X11 Compatibility
 
+We need an wayland socket to communicate the drm info.
+
 ```shell
 env -u DISPLAY -u WAYLAND_DISPLAY -u WAYLAND_SOCKET \
   weston \
