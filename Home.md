@@ -8,4 +8,27 @@ There may have been some issues with this approach in 26.7.3, such as the one re
 
 ### X11 Compatibility
 
-Like the content above this section, `wayland` GPU Context will push the drm PRIME buffer plane to the player, you can try it out.
+```shell
+env -u DISPLAY -u WAYLAND_DISPLAY -u WAYLAND_SOCKET \
+  weston \
+  --backend=headless \
+  --renderer=gl \
+  --socket=mtm \
+  --idle-time=0 \
+  --no-config \
+  --log=/tmp/weston.log &
+
+WESTON_PID=$!
+
+for i in $(seq 1 50); do
+  test -S "$XDG_RUNTIME_DIR/mtm" && break
+  sleep 0.1
+done
+
+env -u WAYLAND_SOCKET \
+  GDK_BACKEND=x11 \
+  WAYLAND_DISPLAY=mtm \
+  tsukimi
+
+kill "$WESTON_PID"
+```
