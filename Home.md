@@ -4,7 +4,7 @@ Welcome to the tsukimi wiki!
 
 Since 26.7.3, we have used wl-proxy and written a fake compositor to forward textures produced by mpv's gpu-next vo.
 
-#### If you encounter video flickering, a black screen, or similar issues, please follow the steps below to troubleshoot:
+If you encounter video flickering, a black screen, or similar issues, please follow the steps below to troubleshoot:
 
 1. If you are in a non-Wayland environment, please try the shell script from the sector `X11 Compatibility`.
 1. Tsukimi disables hardware decoding by default (`--hwdec=no`). Please manually enable hardware decoding by going to Video Page → Right-click → Advanced Settings → Hardware Decoding.
