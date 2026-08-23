@@ -17,7 +17,7 @@ Since 26.7.3, we have used wl-proxy and written a fake compositor to forward tex
 4. If step 3 does not work, switch GPU Context to `wlshm`.
 5. If step 4 still does not work, please report the issue.
 
-#### HDR Content
+### HDR Content
 I will try it when I have an HDR monitor.
 
 ### X11 Compatibility
