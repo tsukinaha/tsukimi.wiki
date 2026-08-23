@@ -11,6 +11,7 @@ Since 26.7.3, we have used wl-proxy and written a fake compositor to forward tex
 
 1. If step 2 does not work, keep hardware decoding enabled, then go to Title Bar → Preferences → Media and set GPU Context to `wayland`.
 
+> [!IMPORTANT]
 > After changing the GPU Context, please make sure to restart the application.
 
 4. If step 3 does not work, switch GPU Context to `wlshm`.
