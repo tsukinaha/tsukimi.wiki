@@ -22,7 +22,7 @@ I will try it when I have an HDR monitor.
 
 ### X11 Compatibility
 
-We need an wayland socket to communicate the drm info.
+We need a wayland socket to communicate the drm info.
 
 ```shell
 env -u DISPLAY -u WAYLAND_DISPLAY -u WAYLAND_SOCKET \
