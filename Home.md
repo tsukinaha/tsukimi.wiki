@@ -18,7 +18,8 @@ If you encounter video flickering, a black screen, or similar issues, please fol
 5. If step 4 still does not work, please report the issue.
 
 ### HDR Content
-I will try it when I have an HDR monitor.
+Since 26.11.1, Tsukimi has supported Rec. 2100 (BT.2020 + PQ transfer).
+Try it in settings
 
 ### X11 Compatibility
 
